@@ -66,9 +66,9 @@ State,State,ORG,-0.034420289855072464,0.17149758454106284,en,4.6
 USDT,USDT,ORG,-0.21784420289855072,0.5205314009661836,en,4.6
 The New York Times,The New York Times,ORG,0.1316425120772947,0.3649538866930172,en,4.6
 The United Nations,The United Nations,ORG,0.07608695652173915,0.15760869565217392,en,4.6
-Nintendo,Nintendo,ORG,0.12560386473429952,0.4975845410628019,en,4.6
-AP News,AP News,ORG,0.043478260869565216,0.24456521739130438,en,4.6
 the German Research Centre for Geosciences,the German Research Centre for Geosciences,ORG,0.05615942028985507,0.19746376811594205,en,4.6
+AP News,AP News,ORG,0.043478260869565216,0.24456521739130438,en,4.6
+Nintendo,Nintendo,ORG,0.12560386473429952,0.4975845410628019,en,4.6
 Vanguard News,Vanguard News,ORG,0.16003787878787878,0.3876262626262626,en,4.4
 GOP,GOP,ORG,0.070160791589363,0.1920463134748849,en,4.2
 magnitude-7.5,magnitude-7.5,ORG,-0.05,0.2583333333333333,en,4.0
@@ -174,32 +174,32 @@ Provincia de Santiago de Cuba,Provincia de Santiago de Cuba,ORG,0.18055555555555
 GIS,GIS,ORG,0.046296296296296294,0.14814814814814814,en,2.4
 BIPOC,BIPOC,ORG,0.0625,0.18055555555555558,en,2.4
 ScienceAlert,ScienceAlert,ORG,0.0,0.0,en,2.3
-Sky News,Sky News,ORG,0.0,0.0,en,2.1999999999999997
 NFL,NFL,ORG,0.1893939393939394,0.3787878787878788,en,2.1999999999999997
-UNHCR,UNHCR,ORG,0.07272727272727274,0.7000000000000001,en,2.1999999999999997
 Caraballeda,Caraballeda,ORG,0.11363636363636365,0.33522727272727276,en,2.1999999999999997
+Sky News,Sky News,ORG,0.0,0.0,en,2.1999999999999997
+UNHCR,UNHCR,ORG,0.07272727272727274,0.7000000000000001,en,2.1999999999999997
 Warner Bros.,Warner Bros.,ORG,-0.1904761904761905,0.14285714285714285,en,2.1
 The Japan Air Self-Defense Force,The Japan Air Self-Defense Force,ORG,0.19318181818181818,0.19696969696969696,en,2.0
 ABC,ABC,ORG,-0.020833333333333325,0.375,en,2.0
 The World Health Organisation,The World Health Organisation,ORG,0.026666666666666665,0.41833333333333333,en,2.0
 ZDNET,ZDNET,ORG,0.0,1.0526315789473684,en,1.9000000000000001
-New World,New World,ORG,0.003286453047218598,0.23904112899328211,en,1.9
-the Culture and Tourism Ministry,the Culture and Tourism Ministry,ORG,0.07894736842105264,0.15789473684210525,en,1.9
-Live Nation,Live Nation,ORG,0.03189792663476874,0.25518341307814996,en,1.9
-The World Bank,The World Bank,ORG,0.15701754385964914,0.3609022556390978,en,1.9
-Instagram,Instagram,ORG,0.08492822966507177,0.23923444976076555,en,1.9
-Air India,Air India,ORG,0.1206140350877193,0.20701754385964913,en,1.9
+Housing Now,Housing Now,ORG,0.15789473684210525,0.18421052631578946,en,1.9
+DST,DST,ORG,-0.12440191387559811,0.2030075187969925,en,1.9
 Geophysics Agency Geophysics Station,Geophysics Agency Geophysics Station,ORG,0.4042105263157895,0.3821052631578947,en,1.9
 Humane World for Animals,Humane World for Animals,ORG,-0.07017543859649122,0.08771929824561403,en,1.9
-DST,DST,ORG,-0.12440191387559811,0.2030075187969925,en,1.9
-Housing Now,Housing Now,ORG,0.15789473684210525,0.18421052631578946,en,1.9
 Crypto Briefing,Crypto Briefing,ORG,0.19736842105263158,0.3508771929824561,en,1.9
+Air India,Air India,ORG,0.1206140350877193,0.20701754385964913,en,1.9
+New World,New World,ORG,0.003286453047218598,0.23904112899328211,en,1.9
 the Ahbap Association,the Ahbap Association,ORG,-0.3007518796992481,0.2218045112781955,en,1.9
+The World Bank,The World Bank,ORG,0.15701754385964914,0.3609022556390978,en,1.9
+Live Nation,Live Nation,ORG,0.03189792663476874,0.25518341307814996,en,1.9
 British Geological Survey,British Geological Survey,ORG,0.19736842105263158,0.13157894736842105,en,1.9
+the Culture and Tourism Ministry,the Culture and Tourism Ministry,ORG,0.07894736842105264,0.15789473684210525,en,1.9
+Taiwan Semiconductor Manufacturing Co.,Taiwan Semiconductor Manufacturing Co.,ORG,0.25263157894736843,0.34210526315789475,en,1.9
 Ticketmaster,Ticketmaster,ORG,0.03189792663476874,0.25518341307814996,en,1.9
-National Alms Agency,National Alms Agency,ORG,0.0,0.0,en,1.9
+Instagram,Instagram,ORG,0.08492822966507177,0.23923444976076555,en,1.9
 the National Assembly of Venezuela,the National Assembly of Venezuela,ORG,0.0,0.03508771929824561,en,1.9
-the Golden State,the Golden State,ORG,0.2607655502392345,0.13157894736842105,en,1.9
+NISAR,NISAR,ORG,0.3092105263157895,0.0,en,1.9
 İşbank,İşbank,ORG,0.0,0.0,en,1.9
 the China Earthquak,the China Earthquak,ORG,0.13157894736842105,0.2006578947368421,en,1.9
 Oxford,Oxford,ORG,0.09236633249791146,0.0,en,1.9
@@ -207,18 +207,19 @@ Langtang,Langtang,ORG,0.0,0.32894736842105265,en,1.9
 G-Secs,G-Secs,ORG,0.0,0.0,en,1.9
 the German Research Center for Geosciences (GFZ,the German Research Center for Geosciences (GFZ,ORG,-0.052631578947368425,0.026315789473684213,en,1.9
 the Euro-Mediterranean Seisomological Center,the Euro-Mediterranean Seisomological Center,ORG,0.052631578947368425,0.15789473684210525,en,1.9
-NISAR,NISAR,ORG,0.3092105263157895,0.0,en,1.9
 ‍said,‍said,ORG,0.0,0.0,en,1.9
+the Cabinet Office,the Cabinet Office,ORG,0.0,0.013157894736842106,en,1.9
 E85,E85,ORG,0.19736842105263158,0.5263157894736842,en,1.9
 The International Organization for Migration,The International Organization for Migration,ORG,-0.17543859649122806,0.0,en,1.9
 CENC,CENC,ORG,0.12280701754385967,0.2631578947368421,en,1.9
 IOM,IOM,ORG,-0.17543859649122806,0.0,en,1.9
 Lions,Lions,ORG,0.0,0.0,en,1.9
 HADR,HADR,ORG,0.3684210526315789,0.30000000000000004,en,1.9
-Taiwan Semiconductor Manufacturing Co.,Taiwan Semiconductor Manufacturing Co.,ORG,0.25263157894736843,0.34210526315789475,en,1.9
+the Golden State,the Golden State,ORG,0.2607655502392345,0.13157894736842105,en,1.9
+National Alms Agency,National Alms Agency,ORG,0.0,0.0,en,1.9
 Office of Civil Defense,Office of Civil Defense,ORG,0.0,0.0,en,1.9
-the Cabinet Office,the Cabinet Office,ORG,0.0,0.013157894736842106,en,1.9
-the Pacific Tsunami Warning Center,the Pacific Tsunami Warning Center,ORG,-0.10526315789473685,0.052631578947368425,en,1.9
+IDF,IDF,ORG,0.013157894736842106,0.0,en,1.9
+China Earthquake Networks Center,China Earthquake Networks Center,ORG,0.10526315789473685,0.15789473684210525,en,1.9
 KAI) Operation Area 2,KAI) Operation Area 2,ORG,0.37894736842105264,0.3263157894736842,en,1.9
 Chupaca,Chupaca,ORG,-0.07894736842105264,0.10526315789473685,en,1.9
 National Civil Defense Institute,National Civil Defense Institute,ORG,-0.10526315789473686,0.24561403508771928,en,1.9
@@ -235,18 +236,17 @@ Papel & Papelón,Papel & Papelón,ORG,0.34210526315789475,0.13157894736842105,en
 the Oval Office,the Oval Office,ORG,-0.6578947368421053,0.39473684210526316,en,1.9
 the Great Pyramid's,the Great Pyramid's,ORG,0.8421052631578948,0.39473684210526316,en,1.9
 the Asian Development Bank,the Asian Development Bank,ORG,0.0,0.0,en,1.9
+the Pacific Tsunami Warning Center,the Pacific Tsunami Warning Center,ORG,-0.10526315789473685,0.052631578947368425,en,1.9
 the National Earthquake Monitoring and Research Centre,the National Earthquake Monitoring and Research Centre,ORG,0.0,0.0,en,1.9
-IDF,IDF,ORG,0.013157894736842106,0.0,en,1.9
-VRSK,VRSK,ORG,0.06578947368421052,0.0,en,1.9
-China Earthquake Networks Center,China Earthquake Networks Center,ORG,0.10526315789473685,0.15789473684210525,en,1.9
+California Post,California Post,ORG,0.14035087719298245,0.2807017543859649,en,1.9
 hiat,hiat,ORG,0.0,0.0,en,1.9
 Al Jazeera,Al Jazeera,ORG,-0.026315789473684213,0.0,en,1.9
 Universal,Universal,ORG,0.017543859649122806,0.017543859649122806,en,1.9
 mag,mag,ORG,0.03508771929824561,0.2280701754385965,en,1.9
 Nevada Air Force,Nevada Air Force,ORG,-0.061134980307912645,0.3319011815252417,en,1.9
 Farrer,Farrer,ORG,0.03070175438596491,0.2631578947368421,en,1.9
-California Post,California Post,ORG,0.14035087719298245,0.2807017543859649,en,1.9
 the U.S. House of Representatives,the U.S. House of Representatives,ORG,0.17543859649122806,0.17543859649122806,en,1.9
+VRSK,VRSK,ORG,0.06578947368421052,0.0,en,1.9
 FC Barcelona,FC Barcelona,ORG,0.11695906432748537,0.18128654970760238,en,1.9
 The Government of India,The Government of India,ORG,0.0,0.2631578947368421,en,1.9
 Momentum Technologies,Momentum Technologies,ORG,0.0,0.13157894736842105,en,1.9
@@ -279,8 +279,8 @@ Mediagazer,Mediagazer,ORG,0.0,0.0,en,1.9
 MSDMA,MSDMA,ORG,0.0,0.0,en,1.9
 the Meghalaya State Disaster Management Authority,the Meghalaya State Disaster Management Authority,ORG,0.0,0.0,en,1.9
 Geol,Geol,ORG,0.0,0.0,en,1.9
-BLACKPINK,BLACKPINK,ORG,-0.13157894736842105,0.0,en,1.9
 Science &amp,Science &amp,ORG,0.2631578947368421,0.0,en,1.9
+BLACKPINK,BLACKPINK,ORG,-0.13157894736842105,0.0,en,1.9
 ESMC,ESMC,ORG,0.0,0.0,en,1.9
 the BloFin,the BloFin,ORG,0.0,0.0,en,1.9
 the Red Cross,the Red Cross,ORG,0.04210526315789474,0.03157894736842106,en,1.9
@@ -337,9 +337,9 @@ ANSA,ANSA,ORG,0.0,0.0,en,1.9
 Capcom,Capcom,ORG,0.060526315789473685,0.0,en,1.9
 Perak,Perak,ORG,0.06140350877192982,0.32456140350877194,en,1.9
 coastNBC News,coastNBC News,ORG,0.18658625730994155,0.2807017543859649,en,1.9
-Spotify,Spotify,ORG,0.07017543859649124,0.2807017543859649,en,1.9
-YATSUSHIRO,YATSUSHIRO,ORG,-0.15789473684210525,0.10526315789473685,en,1.9
 Mineral and Geoscience Department,Mineral and Geoscience Department,ORG,0.06140350877192982,0.32456140350877194,en,1.9
+YATSUSHIRO,YATSUSHIRO,ORG,-0.15789473684210525,0.10526315789473685,en,1.9
+Spotify,Spotify,ORG,0.07017543859649124,0.2807017543859649,en,1.9
 Lat,Lat,ORG,-0.08771929824561404,0.18421052631578946,en,1.9
 The Ministry of Health,The Ministry of Health,ORG,0.02631578947368422,0.16447368421052633,en,1.9
 The European Union,The European Union,ORG,0.046052631578947366,0.08223684210526316,en,1.9
@@ -466,9 +466,9 @@ the White House,the White House,ORG,-0.2929292929292929,0.51010101010101,en,1.1
 the Juan de Fuca Plate,the Juan de Fuca Plate,ORG,0.21212121212121207,0.303030303030303,en,1.1
 The UPSC Civil Services Examination,The UPSC Civil Services Examination,ORG,0.0,0.0,en,1.0
 GLOF,GLOF,ORG,-0.012499999999999997,0.0,en,1.0
-SCOTUS,SCOTUS,ORG,0.0,0.0,en,1.0
-Coordinating Ministry for Human Development and Culture,Coordinating Ministry for Human Development and Culture,ORG,0.04,0.0,en,1.0
+Great Pyramid's,Great Pyramid's,ORG,0.16666666666666666,0.0,en,1.0
 the Supreme Court,the Supreme Court,ORG,0.0,0.0,en,1.0
+Coordinating Ministry for Human Development and Culture,Coordinating Ministry for Human Development and Culture,ORG,0.04,0.0,en,1.0
 National Search and Rescue Agency,National Search and Rescue Agency,ORG,0.0,0.0,en,1.0
 The national disaster management agency,The national disaster management agency,ORG,-0.3,0.0,en,1.0
 Globalist State Faces,Globalist State Faces,ORG,0.1,0.0,en,1.0
@@ -487,9 +487,9 @@ Sikka,Sikka,ORG,0.1726666666666667,0.0,en,1.0
 Nagekeo,Nagekeo,ORG,0.1726666666666667,0.0,en,1.0
 Independence DayAP News Search,Independence DayAP News Search,ORG,0.20833333333333334,0.0,en,1.0
 Gibran,Gibran,ORG,0.35,0.0,en,1.0
-Great Pyramid's,Great Pyramid's,ORG,0.16666666666666666,0.0,en,1.0
 Monash University & Scott Menegon,Monash University & Scott Menegon,ORG,0.65,0.0,en,1.0
-BASARNAS,BASARNAS,ORG,0.0,0.0,en,1.0
+SCOTUS,SCOTUS,ORG,0.0,0.0,en,1.0
+ScienceTags,ScienceTags,ORG,0.65,0.0,en,1.0
 ac,ac,ORG,0.16999999999999998,0.0,en,1.0
 Plan Intl,Plan Intl,ORG,-0.05,0.0,en,1.0
 Super-Dam Is Becoming an Upstream Water Bomb,Super-Dam Is Becoming an Upstream Water Bomb,ORG,0.45,0.0,en,1.0
@@ -501,7 +501,7 @@ the Catastrophe Risk Modeling Ecosystem,the Catastrophe Risk Modeling Ecosystem,
 Join Verisk Model Exchange,Join Verisk Model Exchange,ORG,0.0,0.0,en,1.0
 KatRisk Announces Agreement,KatRisk Announces Agreement,ORG,0.0,0.0,en,1.0
 GOLD DE Forum,GOLD DE Forum,ORG,0.45,0.0,en,1.0
-ScienceTags,ScienceTags,ORG,0.65,0.0,en,1.0
+BASARNAS,BASARNAS,ORG,0.0,0.0,en,1.0
 GOLD DE Forum Binoche,GOLD DE Forum Binoche,ORG,0.0,0.0,en,1.0
 Plan International,Plan International,ORG,0.05,0.0,en,1.0
 7.2-,7.2-,ORG,0.5,0.0,en,1.0
@@ -818,15 +818,15 @@ World Central Kitchen Is Serving Hope,World Central Kitchen Is Serving Hope,ORG,
 ARRL,ARRL,ORG,-0.07142857142857142,0.0,en,1.0
 Satellite Technology Is,Satellite Technology Is,ORG,0.0,0.0,en,1.0
 The World Health Organization,The World Health Organization,ORG,-0.05,0.0,en,1.0
-UNOCHA - United Nations Office for the Coordination of Humanitarian Affairs,UNOCHA - United Nations Office for the Coordination of Humanitarian Affairs,ORG,-0.2,0.0,en,1.0
-SF Giants,SF Giants,ORG,0.25,0.0,en,1.0
+U.S. Southern Command's,U.S. Southern Command's,ORG,0.0,0.0,en,1.0
+Marine Expeditionary,Marine Expeditionary,ORG,0.0,0.0,en,1.0
 UNHCR - United Nations,UNHCR - United Nations,ORG,0.16,0.0,en,1.0
 "Refugees
 ","Refugees
 ",ORG,0.16,0.0,en,1.0
-U.S. Southern Command's,U.S. Southern Command's,ORG,0.0,0.0,en,1.0
+SF Giants,SF Giants,ORG,0.25,0.0,en,1.0
 Secret Service,Secret Service,ORG,0.31666666666666665,0.0,en,1.0
-Marine Expeditionary,Marine Expeditionary,ORG,0.0,0.0,en,1.0
+UNOCHA - United Nations Office for the Coordination of Humanitarian Affairs,UNOCHA - United Nations Office for the Coordination of Humanitarian Affairs,ORG,-0.2,0.0,en,1.0
 SoCal,SoCal,ORG,-0.1,0.0,en,1.0
 "ttanni/Shutterstock
 ","ttanni/Shutterstock
@@ -929,10 +929,10 @@ Google News,Google News,ORG,0.375,0.0,en,1.0
 "VanShuyten
 ","VanShuyten
 ",ORG,0.3375,0.0,en,1.0
-The U.S. Geological Survey l,The U.S. Geological Survey l,ORG,0.0,0.0,en,1.0
-The National Unit for Disaster Risk Management,The National Unit for Disaster Risk Management,ORG,0.0,0.0,en,1.0
 Pan American Health Organization,Pan American Health Organization,ORG,0.11666666666666665,0.0,en,1.0
+The U.S. Geological Survey l,The U.S. Geological Survey l,ORG,0.0,0.0,en,1.0
 PAHO,PAHO,ORG,0.11666666666666665,0.0,en,1.0
+The National Unit for Disaster Risk Management,The National Unit for Disaster Risk Management,ORG,0.0,0.0,en,1.0
 +3962,+3962,ORG,0.13636363636363635,0.0,en,1.0
 Kumamoto General Hospital,Kumamoto General Hospital,ORG,-0.027777777777777762,0.0,en,1.0
 logis… Press,logis… Press,ORG,-0.04,0.0,en,1.0
